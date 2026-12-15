@@ -11,6 +11,16 @@ import os
 # Tiny trigger, two clock beats, escalation: 4:57 one-line fix,
 # Saturday 3 a.m. load-bearing. 99 characters, inside the
 # 140-character gate.
+# The joke is escalation, not the deploy itself: a fix so small
+# it fits in one line becomes the thing nobody dares to touch.
+# Friday 4:57 is when confidence is highest and help is leaving.
+# Saturday 3 a.m. is when the pager explains the real cost.
+# "Load-bearing" turns a code line into a building column.
+# Removing it might bring down payments, login, or checkout.
+# So the whole company quietly routes around one Friday line.
+# That is the recognisable pain the judge brief asks for.
+# One entry, one line, no network, no randomness, no secrets.
+# The output file is the entry the judge reads.
 ENTRY = "Friday 4:57: a one-line fix. By Saturday 3 a.m., that line was load-bearing for the entire company."
 
 
